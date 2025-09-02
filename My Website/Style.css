@@ -1,0 +1,97 @@
+body{
+    background-color: none;
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+}
+
+a{
+    text-decoration: none;
+    color: black;
+}
+
+#facebook{
+padding-top: 5px;
+padding-left: 15px;
+text-shadow: 1px black;
+font-family: serif;
+}
+
+#instagram{
+padding-top: 5px;
+padding-left: 15px;
+text-shadow: 10px black;
+font-family: serif;
+}
+
+#youtube{
+padding-top: 5px;
+padding-left: 15px;
+text-shadow: 10px black;
+font-family: serif;
+}
+
+.navbar {
+    display: flex;
+    justify-content: left;
+    width: 100%;
+    background-color: #1ce64e;
+    padding: 1px ;
+    gap: 30px;
+}
+
+.navbar :hover {
+    background-color: none;
+    border-radius: 6px;
+    
+}
+
+.nav-item {
+  position: relative;
+  padding: 10px 20px;
+  background-color: none;
+  border-radius: 6px;
+  color: rgb(0, 0, 0);
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.dropdown {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: #fff;
+    min-width: 150px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+    border-radius: 6px;
+    z-index: 100;
+}
+
+.dropdown a {
+    display: block;
+    padding: 10px;
+    color: black;
+    text-decoration: none;
+}
+
+.dropdown a:hover {
+    background-color: #5c38dfc2;
+}
+
+/* Show dropdown on hover */
+.nav-item:hover .dropdown {
+    display: block;
+}
+
+.nav-item h2 {
+    margin: 0;
+    color: black;
+    cursor: pointer;
+    transition: transform 0.3s ease, text-shadow 0.3s ease;
+}
+
+.nav-item:hover h2 {
+    transform: scale(1.1);
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5);
+}
